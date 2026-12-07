@@ -86,7 +86,7 @@ export const technicalProjects = [
     kind: 'Independent research',
     when: 'January–May 2026',
     summary:
-      'Research on how working hours, sleep, health, and changing capacity affect productivity and participation. I analyzed more than 337,000 observations from macroeconomic, American Time Use Survey, and physiological datasets in Python, with reproducible analyses and recommendations for health-aware AI tools and workplaces.',
+      'Research on how working hours, sleep, health, and changing capacity affect productivity and participation. I analyzed about 244,000 American Time Use Survey diary days, plus data on 43 countries and two small physiology datasets, in Python, with reproducible analyses and recommendations for health-aware AI tools and workplaces.',
     link: { label: 'Research repository on GitHub', url: 'https://github.com/ReynaGowie/reliability-premium-synthesis' },
   },
   {
